@@ -1,0 +1,11 @@
+Generation   1 | Best x = 4.91630 | f(x) = 24.99300
+Generation  10 | Best x = 4.95872 | f(x) = 24.99830
+Generation  20 | Best x = 4.98878 | f(x) = 24.99987
+Generation  30 | Best x = 4.99962 | f(x) = 25.00000
+Generation  40 | Best x = 4.99992 | f(x) = 25.00000
+Generation  50 | Best x = 4.99992 | f(x) = 25.00000
+
+===== Genetic Algorithm Result =====
+Best x    : 4.99992
+Best f(x) : 25.00000
+Expected  : x = 5, f(x) = 25

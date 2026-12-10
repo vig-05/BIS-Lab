@@ -1,0 +1,12 @@
+Generation   1 | Best x = 5.18519 | f(x) = 24.96571
+Generation  10 | Best x = 4.97354 | f(x) = 24.99930
+Generation  20 | Best x = 4.97354 | f(x) = 24.99930
+Generation  30 | Best x = 4.97354 | f(x) = 24.99930
+Generation  40 | Best x = 4.97354 | f(x) = 24.99930
+Generation  50 | Best x = 4.97354 | f(x) = 24.99930
+
+===== Gene Expression Algorithm Result =====
+Best chromosome : 001001100110101111
+Expressed x     : 4.97354
+Best f(x)       : 24.99930
+Expected        : x = 5, f(x) = 25

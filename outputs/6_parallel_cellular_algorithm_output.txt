@@ -1,0 +1,16 @@
+Iteration   1 | Best cell = (-0.511710, 1.306329) | f = 1.9683421234
+Iteration  10 | Best cell = (-0.012152, -0.007333) | f = 0.0002014385
+Iteration  20 | Best cell = (0.004330, -0.001742) | f = 0.0000217878
+Iteration  30 | Best cell = (0.004330, -0.001742) | f = 0.0000217878
+Iteration  40 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+Iteration  50 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+Iteration  60 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+Iteration  70 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+Iteration  80 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+Iteration  90 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+Iteration 100 | Best cell = (0.000430, 0.001582) | f = 0.0000026858
+
+===== Parallel Cellular Algorithm Result =====
+Best cell position : (0.000430, 0.001582)
+Best f(x)          : 0.0000026858
+Expected           : (0, 0), f = 0

@@ -1,0 +1,10 @@
+Iteration   1 | Best tour length = 29.8264
+Iteration  10 | Best tour length = 29.3089
+Iteration  20 | Best tour length = 29.3089
+Iteration  30 | Best tour length = 29.3089
+Iteration  40 | Best tour length = 29.3089
+Iteration  50 | Best tour length = 29.3089
+
+===== ACO Result =====
+Best tour   : A -> B -> G -> H -> C -> D -> E -> F -> A
+Best length : 29.3089
